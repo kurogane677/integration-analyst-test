@@ -158,7 +158,7 @@ Method: `POST`
 
 `SUBMITTED` → `UNDER_REVIEW` → `APPROVED` atau `REJECTED`. Dari `SUBMITTED` atau `UNDER_REVIEW`, pengajuan juga bisa menjadi `CANCELLED`.
 
-## Format error (semua endpoint)
+## Format error semua status  4xx ~ 5xx (semua endpoint)
 
 ```json
 {
@@ -166,19 +166,6 @@ Method: `POST`
   "exception": {
     "code": "KYC_NOT_VERIFIED",
     "message": "Verifikasi identitas (e-KYC) belum selesai",
-    "traceId": "4bf92f3577b34da6a3ce929d0e0e4736"
-  }
-}
-```
-
-Format Error untuk status 5xx:
-
-```json
-{
-  "success": false,
-  "exception": {
-    "code": "INTERNAL_ERROR",
-    "message": "Internal System Error, please contact Support Admin.",
     "traceId": "4bf92f3577b34da6a3ce929d0e0e4736"
   }
 }
